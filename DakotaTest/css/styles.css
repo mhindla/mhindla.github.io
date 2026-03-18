@@ -1,0 +1,89 @@
+@charset "UTF-8";
+/* CSS Document */
+
+body{
+background-color:#D1D1D1;
+}
+
+
+.col-lg-4{
+padding-top: 20px;
+}
+
+.col-lg-8{
+padding-bottom:20px;
+padding-top: 20px;
+
+}
+
+h2{
+color:red;
+}
+
+h3{
+color:red;
+}
+
+.col-4{
+padding-top: 140px;
+
+}
+
+.col-8{
+padding-top:50px;
+padding-bottom:50px;
+}
+
+
+.footer{
+	background-color:white;
+	padding-top:25px;
+	padding-bottom:50px;
+}
+
+.container1{
+	padding:50px 0px 50px 0px;
+}
+
+.col-5{
+	padding-left:50px;
+	padding-bottom:50px;
+}
+
+.col-7{
+	padding-bottom:50px;
+}
+
+
+input[type=text]:focus {
+  background-color:#ED8A8C;
+  color:white;
+}
+
+textarea:focus{
+ background-color:#ED8A8C;
+ color:white;
+}
+
+input[type=submit]{
+	background-color:white;
+	color:red;
+	border:none;
+	cursor:pointer;
+}
+
+input[type=submit]:hover{
+	background-color:#ED8A8C;
+	color:white;
+	cursor:pointer;
+}
+
+.col{
+	padding-top: 50px;
+}
+
+.col-6{
+	padding-top:50px;
+}
+
+
